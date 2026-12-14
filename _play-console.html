@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brambling Play Console answers</title>
+  <meta name="claude:search" content="A private checklist of Google Play Console answers for the Brambling wildlife field guide app: policy links, app content, Data safety, content rating, target audience and foreground service declarations, with copy buttons. Styled like a field-guide page on warm paper, with links to the Privacy policy and Terms of use pages.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png?v=3">
+  <style>
+    @font-face { font-family: "Lora"; src: url("assets/fonts/lora.ttf") format("truetype"); font-weight: 400 700; font-display: swap; }
+    @font-face { font-family: "Source Sans 3"; src: url("assets/fonts/source-sans-3.ttf") format("truetype"); font-weight: 300 700; font-display: swap; }
+    :root {
+      color-scheme: light;
+      --ground: #f6f3eb; --card: #fffdf8; --well: #ece7da; --rule: #dcd5c3;
+      --ink: #29372e; --muted: #586559; --rust: #964729; --rust-hover: #7c391f; --rust-soft: #f3e2d7;
+      --pine: #435b44; --on-rust: #fffdf8;
+      --display: "Lora", Georgia, serif; --body: "Source Sans 3", system-ui, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        color-scheme: dark;
+        --ground: #191e1a; --card: #232924; --well: #2c352d; --rule: #3a433b;
+        --ink: #e8e6da; --muted: #a9b2a4; --rust: #e29a74; --rust-hover: #ebb090; --rust-soft: #40302a;
+        --pine: #a3c19a; --on-rust: #191e1a;
+      }
+    }
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --ground: #191e1a; --card: #232924; --well: #2c352d; --rule: #3a433b;
+      --ink: #e8e6da; --muted: #a9b2a4; --rust: #e29a74; --rust-hover: #ebb090; --rust-soft: #40302a;
+      --pine: #a3c19a; --on-rust: #191e1a;
+    }
+    * { box-sizing: border-box; min-width: 0; }
+    html { scroll-padding-top: 24px; }
+    body { margin: 0; background: var(--ground); color: var(--ink); font: 16.5px/1.55 var(--body); overflow-x: clip; }
+    .wrap { width: min(980px, calc(100% - 32px)); margin-inline: auto; }
+    header { border-bottom: 1px solid var(--rule); }
+    .head { display: flex; align-items: center; gap: 14px; min-height: 80px; }
+    .head img { width: 50px; height: 50px; border-radius: 12px; }
+    .head b { font-family: var(--display); font-weight: 600; font-size: 26px; letter-spacing: -0.02em; }
+    .head span { color: var(--muted); font-size: 15px; margin-left: auto; text-align: right; }
+    h1 { font-family: var(--display); font-weight: 600; font-size: clamp(32px, 5vw, 46px); line-height: 1.08; letter-spacing: -0.025em; margin: 44px 0 10px; }
+    .motto { font-family: var(--display); font-weight: 600; color: var(--pine); font-size: 21px; margin: 0 0 14px; }
+    .lead { color: var(--muted); max-width: 64ch; margin: 0 0 26px; }
+    h2 { font-family: var(--display); font-weight: 600; font-size: 25px; letter-spacing: -0.02em; margin: 52px 0 6px; }
+    h2 + p { color: var(--muted); margin: 0 0 14px; max-width: 70ch; }
+    a { color: var(--rust); text-underline-offset: 3px; }
+    a:hover { color: var(--rust-hover); }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--rust); outline-offset: 3px; border-radius: 6px; }
+    .todo { background: var(--card); border: 1px solid var(--rule); border-radius: 14px; padding: 20px 22px; }
+    .todo h2 { margin-top: 0; font-size: 21px; }
+    .todo ol { margin: 0; padding-left: 1.3em; }
+    .todo li { margin: 8px 0; }
+    .pages { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 14px; margin: 18px 0 0; }
+    .page-link { display: block; padding: 16px 18px; border: 1px solid var(--rule); border-radius: 14px; background: var(--card); text-decoration: none; color: var(--ink); min-height: 44px; }
+    .page-link b { font-family: var(--display); font-size: 19px; color: var(--rust); }
+    .page-link span { display: block; color: var(--muted); font-size: 15px; margin-top: 2px; }
+    nav.scroll { display: flex; flex-wrap: wrap; gap: 6px 20px; padding: 14px 0; border-block: 1px solid var(--rule); margin-top: 34px; font-size: 15.5px; }
+    @media (min-width: 900px) { nav.scroll { position: sticky; top: 0; background: var(--ground); z-index: 2; } }
+    .rows { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+    .rows > li { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+    .q { font-weight: 600; }
+    .a { color: var(--ink); }
+    .a small { display: block; color: var(--muted); font-size: 14.5px; margin-top: 3px; }
+    .pill { display: inline-block; padding: 1px 11px; border-radius: 999px; background: var(--well); color: var(--pine); font-weight: 600; font-size: 15px; margin-right: 6px; }
+    .copy-block { position: relative; background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 12px 14px 12px; margin-top: 8px; white-space: pre-wrap; font-size: 15px; color: var(--ink); }
+    .copy { float: right; margin: -4px -6px 6px 10px; min-height: 36px; padding: 4px 14px; border-radius: 10px; border: 1px solid var(--rule); background: var(--card); color: var(--rust); font: 600 14px var(--body); cursor: pointer; }
+    .copy:hover { background: var(--rust-soft); }
+    footer { margin-top: 64px; padding: 28px 0 44px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 14.5px; }
+    @media (max-width: 640px) {
+      .rows > li { grid-template-columns: minmax(0, 1fr); }
+      .head span { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap head">
+      <img src="assets/brand/icon-128.webp?v=3" alt="" width="50" height="50">
+      <b>Brambling</b>
+      <span>Private · not on brambling.uk</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Google Play: policies and answers</h1>
+    <p class="motto">Built for the field.</p>
+    <p class="lead">Everything Play Console asks about policy for Brambling 0.25.0 (com.elsewherefox.brambling), checked against the app's real permissions and code on 14 December 2026. Paste the answers below as they are.</p>
+
+    <section class="todo" aria-labelledby="todo">
+      <h2 id="todo">Do these before you submit</h2>
+      <ol>
+        <li><strong>Put the site live</strong> at www.brambling.uk (GitHub Pages + IONOS DNS). Play checks the privacy link opens.</li>
+        <li><strong>Make sure hello@brambling.uk receives mail.</strong> It is the contact on both policies and in Play.</li>
+        <li><strong>Add a "Privacy policy" link inside the app</strong> (Settings or About) to https://www.brambling.uk/privacy.html. Google requires one in the app as well as in Play Console; 0.25.0 has none yet.</li>
+        <li><strong>Record two short screen videos</strong> on the Fold for the foreground-service form (see below) and upload them unlisted to YouTube.</li>
+        <li><strong>If the Europe maps become a paid extra at launch</strong>, answer "Yes" to digital purchases in the content rating, and re-check the privacy page's "Download optional extra content" line still matches.</li>
+      </ol>
+    </section>
+
+    <div class="pages">
+      <a class="page-link" href="privacy.html"><b>Privacy policy</b><span>www.brambling.uk/privacy.html</span></a>
+      <a class="page-link" href="terms.html"><b>Terms of use</b><span>www.brambling.uk/terms.html</span></a>
+    </div>
+
+    <nav class="scroll" aria-label="Sections">
+      <a href="#links">Links</a>
+      <a href="#content">App content</a>
+      <a href="#safety">Data safety</a>
+      <a href="#rating">Content rating</a>
+      <a href="#audience">Target audience</a>
+      <a href="#fgs">Foreground services</a>
+      <a href="#listing">Store settings</a>
+    </nav>
+
+    <h2 id="links">Links and contact</h2>
+    <p>Play Console → Policy and programs → App content, and Grow → Store settings.</p>
+    <ul class="rows">
+      <li><span class="q">Privacy policy URL</span><span class="a">https://www.brambling.uk/privacy.html <button class="copy" data-copy="https://www.brambling.uk/privacy.html">Copy</button></span></li>
+      <li><span class="q">Website</span><span class="a">https://www.brambling.uk <button class="copy" data-copy="https://www.brambling.uk">Copy</button></span></li>
+      <li><span class="q">Contact email</span><span class="a">hello@brambling.uk <button class="copy" data-copy="hello@brambling.uk">Copy</button></span></li>
+      <li><span class="q">Delete account URL</span><span class="a"><span class="pill">Not needed</span>Brambling has no accounts.<small>If asked anyway, use https://www.brambling.uk/privacy.html#delete</small></span></li>
+    </ul>
+
+    <h2 id="content">App content declarations</h2>
+    <p>Each one is its own card under App content.</p>
+    <ul class="rows">
+      <li><span class="q">Ads</span><span class="a"><span class="pill">No</span>The app contains no ads.</span></li>
+      <li><span class="q">App access</span><span class="a"><span class="pill">All functionality available</span>No login or special access needed.</span></li>
+      <li><span class="q">Advertising ID</span><span class="a"><span class="pill">No</span>Not used. Checked: no AD_ID permission in the merged manifest.</span></li>
+      <li><span class="q">Government app</span><span class="a"><span class="pill">No</span></span></li>
+      <li><span class="q">Financial features</span><span class="a"><span class="pill">None</span>"My app doesn't provide any financial features."</span></li>
+      <li><span class="q">Health apps</span><span class="a"><span class="pill">None</span>"My app does not have any health features."</span></li>
+      <li><span class="q">News app</span><span class="a"><span class="pill">No</span></span></li>
+      <li><span class="q">Location permissions</span><span class="a"><span class="pill">Not asked</span>Only appears for background location. Brambling uses location only while open (or a walk it started is recording), so this form should not show.</span></li>
+      <li><span class="q">Photo and video permissions</span><span class="a"><span class="pill">Not asked</span>The app uses the system photo picker and camera, with no media permissions.</span></li>
+    </ul>
+
+    <h2 id="safety">Data safety</h2>
+    <p>"Collected" means sent off the phone to you or a third party. Everything Brambling handles stays on the phone, so the honest answer is no.</p>
+    <ul class="rows">
+      <li><span class="q">Does your app collect or share any of the required user data types?</span><span class="a"><span class="pill">No</span>
+        <small>Location, audio, photos, sightings and settings are processed and stored only on the device. Model and map downloads send no user data; only the IP address any download needs, which Google's guidance doesn't count as collection. Android vitals crash data comes from Google, not from an SDK in the app.</small></span></li>
+      <li><span class="q">Security practices</span><span class="a"><span class="pill">Skipped</span>Play skips these once you answer No above. If you ever answer Yes: all traffic is HTTPS (cleartext is blocked in the manifest).</span></li>
+      <li><span class="q">What the store will show</span><span class="a">"No data collected" and "No data shared with third parties".</span></li>
+    </ul>
+
+    <h2 id="rating">Content rating (IARC questionnaire)</h2>
+    <ul class="rows">
+      <li><span class="q">Category</span><span class="a"><span class="pill">Reference, News, or Educational</span></span></li>
+      <li><span class="q">Violence, fear, sex, language, drugs, gambling</span><span class="a"><span class="pill">No</span>to all.<small>Predators and prey are shown as natural-history plates, not as violence.</small></span></li>
+      <li><span class="q">Users can interact or exchange content</span><span class="a"><span class="pill">No</span></span></li>
+      <li><span class="q">Shares the user's location with other users</span><span class="a"><span class="pill">No</span></span></li>
+      <li><span class="q">Digital purchases</span><span class="a"><span class="pill">No for now</span>Change to Yes if a paid extra ships.</span></li>
+      <li><span class="q">Expected rating</span><span class="a">PEGI 3 · Everyone · USK 0</span></li>
+    </ul>
+
+    <h2 id="audience">Target audience and content</h2>
+    <ul class="rows">
+      <li><span class="q">Target age groups</span><span class="a"><span class="pill">13–15, 16–17, 18 and over</span>
+        <small>Recommended. Ticking under-13 groups puts the app under the Families policy (extra review, teacher-approved rules). Brambling is still fine for children to use; the privacy policy says so.</small></span></li>
+      <li><span class="q">Could the app unintentionally appeal to children?</span><span class="a"><span class="pill">No</span>It is a reference field guide for walkers of all ages, with no characters, games or child-directed content.</span></li>
+    </ul>
+
+    <h2 id="fgs">Foreground service permissions</h2>
+    <p>Play asks for a description and a video for each type. Record each on the Fold, about 30 seconds, and upload unlisted.</p>
+    <ul class="rows">
+      <li><span class="q">Microphone (ListenService)</span><span class="a">
+        <span class="pill">Task type: user-initiated, audio</span>
+        <div class="copy-block"><button class="copy" data-target="fgs-mic">Copy</button><span id="fgs-mic">Brambling is an offline wildlife field guide. Sound ID names birds by their song, analysed entirely on the device. On a walk, the user taps Start in Field mode and can then lock the phone and put it in a pocket; the foreground service keeps listening and shows a persistent notification with a Stop button. Listening stops when the user taps Stop, or by itself after 4 hours to save battery. If the service were deferred or stopped, birds singing while the screen is off would be missed, which is the main use of the feature. No audio leaves the device.</span></div>
+        <small>Video: open Field mode, start Sound ID, lock the screen, pull down the notification, show Stop.</small></span></li>
+      <li><span class="q">Location (WalkService)</span><span class="a">
+        <span class="pill">Task type: user-initiated, location</span>
+        <div class="copy-block"><button class="copy" data-target="fgs-loc">Copy</button><span id="fgs-loc">Brambling is an offline wildlife field guide. When the user starts recording a walk in Field mode, the foreground service records the walk's route with the screen off, so sightings can be placed where they were seen and the walk shown on a map afterwards. It runs only after the user taps Start while the app is open, shows a persistent notification, and stops when the user ends the walk, or by itself after 8 hours. Without it the route would break whenever the phone is pocketed. The route is stored only on the device.</span></div>
+        <small>Video: open Field mode, start a walk, lock the screen, show the notification, unlock, end the walk and show the route.</small></span></li>
+    </ul>
+
+    <h2 id="listing">Store settings</h2>
+    <ul class="rows">
+      <li><span class="q">App category</span><span class="a"><span class="pill">Education</span>Where most field-guide and bird-ID apps sit. Books &amp; Reference is the fallback.</span></li>
+      <li><span class="q">Tags</span><span class="a">Nature, Outdoors, Reference</span></li>
+      <li><span class="q">Short description</span><span class="a">
+        <div class="copy-block"><button class="copy" data-target="short-desc">Copy</button><span id="short-desc">UK birds, animals and insects, illustrated. Built for the field, works offline.</span></div>
+        <small>79 of 80 characters.</small></span></li>
+    </ul>
+  </main>
+
+  <footer>
+    <div class="wrap">Made in the UK by Elsewhere Fox · Prepared 14 December 2026 · Sources: the app's AndroidManifest.xml, backup rules and download code (0.25.0, build 134).</div>
+  </footer>
+
+  <script>
+  {
+    const say = (b, t) => { const o = b.textContent; b.textContent = t; setTimeout(() => { b.textContent = o; }, 1400); };
+    document.addEventListener('click', async (e) => {
+      const b = e.target.closest('.copy');
+      if (!b) return;
+      const text = b.dataset.copy || document.getElementById(b.dataset.target).textContent;
+      try { await navigator.clipboard.writeText(text); say(b, 'Copied'); }
+      catch { say(b, 'Select and copy'); }
+    });
+  }
+  </script>
+</body>
+</html>
