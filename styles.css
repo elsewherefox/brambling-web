@@ -2761,11 +2761,12 @@ dialog.bird-dialog::backdrop {
   }
 }
 
-/* New logo (14 Dec 2026): loose feather + bespoke wordmark, from brambling-web/assets/brand/logos */
-.brand-feather { width: auto; height: 58px; flex: none; }
-.brand-wordmark { width: auto; height: 36px; display: block; }
+/* Logo (14 Dec 2026): exact horizontal lockup from brambling-web/assets/brand/logos (transparent, dark text), trimmed */
+.brand-logo { width: auto; height: 60px; display: block; }
+.launch-line { font-size: 18px; gap: 12px; }
+.launch-dot { width: 10px; height: 10px; }
 @media (max-width: 640px) {
-  .brand-feather { height: 46px; }
-  .brand-wordmark { height: 28px; }
+  .brand-logo { height: 48px; }
+  .launch-line { font-size: 16px; }
 }
 
