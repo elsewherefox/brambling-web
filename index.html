@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brambling — UK wildlife, built for the field</title>
+  <meta name="description" content="Explore. Identify. Remember. Brambling is an offline-first UK wildlife field guide for birds, animals and insects. Launching March 2027 on Android and iOS.">
+  <meta name="theme-color" content="#f6f3eb">
+  <link rel="canonical" href="https://www.brambling.uk/">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png?v=2">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/brand/favicon-64.png?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/brand/apple-touch-icon.png?v=2">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Brambling">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://www.brambling.uk/">
+  <meta property="og:title" content="Brambling — Built for the field">
+  <meta property="og:description" content="Explore. Identify. Remember. UK birds, animals &amp; insects, fully offline. Launching March 2027 on Android and iOS.">
+  <meta property="og:image" content="https://www.brambling.uk/assets/brand/og-brambling.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .hero-contact { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 8px; }
+    .hero-contact .btn-primary { text-decoration: none; }
+    .hero-contact + .hero-note { margin-top: 14px; }
+    .site-footer { margin-top: 0; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">
+        <span class="brand-mark">
+          <img src="assets/brand/icon-128.webp?v=2" alt="" width="58" height="58">
+        </span>
+        <span class="brand-name">Brambling</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="launch-line">
+            <span class="launch-dot" aria-hidden="true"></span>
+            Launching March 2027 · Android &amp; iOS
+          </p>
+          <h1>UK wildlife, <em>built for the field.</em></h1>
+          <p class="hero-motto">Explore. Identify. Remember.</p>
+          <p class="hero-lead">
+            Birds, animals, and insects across Britain — illustrated in full annotated plates with tracks, seasonal plumages, Field mode, live sound recognition, and offline photo ID ready with one hand.
+          </p>
+
+          <div class="hero-contact">
+            <a class="btn-primary" href="mailto:hello@brambling.uk">Get in touch</a>
+          </div>
+          <p class="hero-note">
+            Questions, press, or early review builds: <a href="mailto:hello@brambling.uk">hello@brambling.uk</a>
+          </p>
+
+          <div class="hero-facts" aria-label="Guide highlights">
+            <div class="hero-fact">
+              <strong>636 birds</strong>
+              <span>Full UK list illustrated</span>
+            </div>
+            <div class="hero-fact">
+              <strong>240+ wildlife</strong>
+              <span>Animals &amp; insects</span>
+            </div>
+            <div class="hero-fact">
+              <strong>100% offline</strong>
+              <span>Sound, photo ID &amp; plates</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stage" aria-label="Brambling app preview beside a natural-history Brambling illustration">
+          <div class="hero-phone">
+            <div class="hero-phone-status" aria-hidden="true">
+              <span>09:42</span>
+              <span class="hero-phone-island"></span>
+              <span>Offline</span>
+            </div>
+            <div class="hero-phone-body">
+              <div class="hero-phone-head">
+                <strong>Brambling</strong>
+                <em>Fringilla montifringilla</em>
+              </div>
+              <div class="hero-phone-plate">
+                <img src="assets/birds/brambling.webp" alt="Annotated Brambling illustration inside the Brambling app" width="640" height="447" fetchpriority="high">
+                <span class="hero-pin hero-pin--crown">Mottled crown</span>
+                <span class="hero-pin hero-pin--wing">White wingbar</span>
+                <span class="hero-pin hero-pin--breast">Orange breast</span>
+              </div>
+              <div class="hero-phone-sound">
+                <div class="hero-phone-sound-head">
+                  <span>Field mode · Sound ID</span>
+                  <span class="hero-sound-live" id="heroSoundState">Listening</span>
+                </div>
+                <canvas id="heroWaveCanvas" width="248" height="46" aria-hidden="true"></canvas>
+              </div>
+            </div>
+          </div>
+          <figure class="hero-bird-companion" aria-hidden="true">
+            <img src="assets/birds/brambling.webp" alt="" width="1100" height="769">
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-maker">
+        <img class="fox-mark fox-light" src="assets/brand/fox-light.png" alt="Elsewhere Fox" width="14" height="26">
+        <span>Made in the UK by <strong>Elsewhere Fox</strong> · Brambling.uk</span>
+      </div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy</a>
+        <a href="mailto:hello@brambling.uk">hello@brambling.uk</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="wave.js" defer></script>
+</body>
+</html>
