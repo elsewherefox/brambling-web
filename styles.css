@@ -2760,3 +2760,12 @@ dialog.bird-dialog::backdrop {
     padding: 36px 0 56px;
   }
 }
+
+/* New logo (14 Dec 2026): loose feather + bespoke wordmark, from brambling-web/assets/brand/logos */
+.brand-feather { width: auto; height: 58px; flex: none; }
+.brand-wordmark { width: auto; height: 36px; display: block; }
+@media (max-width: 640px) {
+  .brand-feather { height: 46px; }
+  .brand-wordmark { height: 28px; }
+}
+
